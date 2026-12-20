@@ -1,14 +1,15 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
-    padding: 30px;
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
 }
 
-h1 {
-    color: #333333;
+.task-input input {
+    padding: 10px;
+    font-size: 16px;
 }
 
-#tasks {
-    padding-left: 20px;
+.task-input button {
+    padding: 10px 15px;
+    cursor: pointer;
 }
